@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hydra Mini Transport | Chennai ↔ Hyderabad</title>
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">
+        <span class="logo-icon"><i class="fas fa-truck"></i></span>
+        <span class="logo-text">HYDRA <span class="logo-accent">TRANSPORT</span></span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#vehicles" class="nav-link">Vehicles</a>
+        <a href="#how-it-works" class="nav-link">How It Works</a>
+        <a href="#why-us" class="nav-link">Why Choose Us</a>
+      </nav>
+      <a href="#vehicles" class="btn btn-primary nav-cta">Book a Truck</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg" style="background-image: url('https://www.genspark.ai/api/files/s/KEkirkP2')"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-route-badge">
+        <i class="fas fa-map-marker-alt"></i> CHENNAI ↔ HYDERABAD
+      </div>
+      <h1 class="hero-title">Mini Transport<br /><span class="hero-accent">Made Simple.</span></h1>
+      <p class="hero-sub">Safe, reliable and convenient mini transport for room shifting, household goods and cargo between Chennai and Hyderabad.</p>
+      <div class="hero-actions">
+        <a href="#vehicles" class="btn btn-primary btn-lg">
+          <i class="fas fa-truck"></i> Explore Vehicles
+        </a>
+        <a href="#vehicles" class="btn btn-outline-white btn-lg">
+          <i class="fas fa-calendar-check"></i> Book a Truck
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE US — FEATURE CARDS ===== -->
+  <section class="features" id="why-us">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Our Advantages</span>
+        <h2 class="section-title">Why Choose Our Mini Transport Service?</h2>
+        <p class="section-sub">Safe, fast and reliable goods transport from Chennai to Hyderabad.</p>
+      </div>
+      <div class="feature-cards">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-truck"></i>
+          </div>
+          <h3>Truck</h3>
+          <p>Choose the right vehicle based on your goods and required capacity.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h3>Safety</h3>
+          <p>Your household items and goods are handled carefully from pickup to delivery.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-map-marker-alt"></i>
+          </div>
+          <h3>GPS Tracking</h3>
+          <p>Track your booked vehicle and route status easily.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-clock"></i>
+          </div>
+          <h3>On-Time Delivery</h3>
+          <p>Reliable pickup and timely delivery for every booking.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VEHICLES SECTION ===== -->
+  <section class="vehicles" id="vehicles">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Our Fleet</span>
+        <h2 class="section-title">Choose Your Transport</h2>
+        <p class="section-sub">Select the vehicle that best matches your goods and move requirements.</p>
+      </div>
+
+      <div class="vehicle-grid" id="vehicle-grid">
+
+        <!-- Vehicle 1 -->
+        <div class="vehicle-card" data-vehicle="1">
+          <div class="vehicle-badge">Most Popular</div>
+          <div class="vehicle-img-wrap">
+            <img src="miniboxcargo.png" alt="Mini Box Cargo" class="vehicle-img" loading="lazy" />
+          </div>
+          <div class="vehicle-info">
+            <div class="vehicle-route">
+              <i class="fas fa-route"></i> Chennai → Hyderabad
+            </div>
+            <h3 class="vehicle-name">Mini Box Cargo</h3>
+            <div class="vehicle-specs">
+              <span class="spec"><i class="fas fa-weight-hanging"></i> Up to 600 kg</span>
+              <span class="spec"><i class="fas fa-box"></i> Closed Container</span>
+            </div>
+            <div class="vehicle-price">
+              <span class="price-from">Starting from</span>
+              <span class="price-value">₹7,999</span>
+            </div>
+            <div class="vehicle-actions">
+              <button class="btn btn-outline-green" onclick="openModal(1)">
+                <i class="fas fa-eye"></i> View Details
+              </button>
+              <button class="btn btn-primary add-booking-btn" onclick="addToBooking(1)">
+                <i class="fas fa-plus"></i> Add to Booking
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vehicle 2 -->
+        <div class="vehicle-card" data-vehicle="2">
+          <div class="vehicle-img-wrap">
+            <img src="pickupload.png" alt="Pickup Load Carrier" class="vehicle-img" loading="lazy" />
+          </div>
+          <div class="vehicle-info">
+            <div class="vehicle-route">
+              <i class="fas fa-route"></i> Chennai → Hyderabad
+            </div>
+            <h3 class="vehicle-name">Pickup Load Carrier</h3>
+            <div class="vehicle-specs">
+              <span class="spec"><i class="fas fa-weight-hanging"></i> Up to 1 Ton</span>
+              <span class="spec"><i class="fas fa-dolly"></i> Open Flatbed</span>
+            </div>
+            <div class="vehicle-price">
+              <span class="price-from">Starting from</span>
+              <span class="price-value">₹11,999</span>
+            </div>
+            <div class="vehicle-actions">
+              <button class="btn btn-outline-green" onclick="openModal(2)">
+                <i class="fas fa-eye"></i> View Details
+              </button>
+              <button class="btn btn-primary add-booking-btn" onclick="addToBooking(2)">
+                <i class="fas fa-plus"></i> Add to Booking
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vehicle 3 -->
+        <div class="vehicle-card" data-vehicle="3">
+          <div class="vehicle-img-wrap">
+            <img src="mediumgoods.png" alt="Medium Goods Truck" class="vehicle-img" loading="lazy" />
+          </div>
+          <div class="vehicle-info">
+            <div class="vehicle-route">
+              <i class="fas fa-route"></i> Chennai → Hyderabad
+            </div>
+            <h3 class="vehicle-name">Medium Goods Truck</h3>
+            <div class="vehicle-specs">
+              <span class="spec"><i class="fas fa-weight-hanging"></i> Up to 2 Ton</span>
+              <span class="spec"><i class="fas fa-box-open"></i> Open High-Deck</span>
+            </div>
+            <div class="vehicle-price">
+              <span class="price-from">Starting from</span>
+              <span class="price-value">₹18,999</span>
+            </div>
+            <div class="vehicle-actions">
+              <button class="btn btn-outline-green" onclick="openModal(3)">
+                <i class="fas fa-eye"></i> View Details
+              </button>
+              <button class="btn btn-primary add-booking-btn" onclick="addToBooking(3)">
+                <i class="fas fa-plus"></i> Add to Booking
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vehicle 4 -->
+        <div class="vehicle-card" data-vehicle="4">
+          <div class="vehicle-img-wrap">
+            <img src="heavycargo.png" alt="Heavy Cargo Truck" class="vehicle-img" loading="lazy" />
+          </div>
+          <div class="vehicle-info">
+            <div class="vehicle-route">
+              <i class="fas fa-route"></i> Chennai → Hyderabad
+            </div>
+            <h3 class="vehicle-name">Heavy Cargo Truck</h3>
+            <div class="vehicle-specs">
+              <span class="spec"><i class="fas fa-weight-hanging"></i> Up to 5 Ton</span>
+              <span class="spec"><i class="fas fa-industry"></i> Steel Cage Body</span>
+            </div>
+            <div class="vehicle-price">
+              <span class="price-from">Starting from</span>
+              <span class="price-value">₹32,999</span>
+            </div>
+            <div class="vehicle-actions">
+              <button class="btn btn-outline-green" onclick="openModal(4)">
+                <i class="fas fa-eye"></i> View Details
+              </button>
+              <button class="btn btn-primary add-booking-btn" onclick="addToBooking(4)">
+                <i class="fas fa-plus"></i> Add to Booking
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Process</span>
+        <h2 class="section-title">How It Works</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">01</div>
+          <div class="step-icon"><i class="fas fa-map-marked-alt"></i></div>
+          <h3 class="step-title">Choose Your Route</h3>
+          <p class="step-desc">Select your transport route between Chennai and Hyderabad.</p>
+        </div>
+        <div class="step-connector"><i class="fas fa-arrow-right"></i></div>
+        <div class="step">
+          <div class="step-number">02</div>
+          <div class="step-icon"><i class="fas fa-truck-moving"></i></div>
+          <h3 class="step-title">Choose Your Vehicle</h3>
+          <p class="step-desc">Select a vehicle according to the amount and weight of your goods.</p>
+        </div>
+        <div class="step-connector"><i class="fas fa-arrow-right"></i></div>
+        <div class="step">
+          <div class="step-number">03</div>
+          <div class="step-icon"><i class="fas fa-calendar-check"></i></div>
+          <h3 class="step-title">Book Your Transport</h3>
+          <p class="step-desc">Add the vehicle to your booking and continue with the booking process.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRUST / SERVICE SECTION ===== -->
+  <section class="trust-section">
+    <div class="container trust-inner">
+      <div class="trust-img-col">
+        <div class="trust-img-wrap">
+          <img src="heavycargo.png" alt="Hydra Transport Truck" />
+          <div class="trust-img-badge">
+            <i class="fas fa-shield-alt"></i>
+            <span>Verified &amp; Trusted</span>
+          </div>
+        </div>
+      </div>
+      <div class="trust-text-col">
+        <span class="section-label">About Us</span>
+        <h2 class="section-title">Reliable Transport.<br />Every Trip.</h2>
+        <p class="trust-desc">From room shifting and household goods to mini cargo transportation, Hydra Mini Transport helps move your belongings safely between Chennai and Hyderabad.</p>
+        <ul class="trust-highlights">
+          <li><i class="fas fa-check-circle"></i> Safe handling</li>
+          <li><i class="fas fa-check-circle"></i> Reliable vehicles</li>
+          <li><i class="fas fa-check-circle"></i> GPS tracking</li>
+          <li><i class="fas fa-check-circle"></i> Timely delivery</li>
+        </ul>
+        <a href="#vehicles" class="btn btn-primary btn-lg">
+          <i class="fas fa-truck"></i> View Vehicles
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ROUTE SECTION ===== -->
+  <section class="route-section">
+    <div class="container">
+      <div class="section-header section-header--light">
+        <span class="section-label-dark">Our Routes</span>
+        <h2 class="section-title-light">Mini Transport Services Across<br />Chennai and Hyderabad</h2>
+      </div>
+      <div class="route-visual">
+        <div class="route-city">
+          <div class="route-city-icon">
+            <i class="fas fa-city"></i>
+          </div>
+          <span class="route-city-name">Chennai</span>
+          <span class="route-city-sub">Tamil Nadu</span>
+        </div>
+        <div class="route-path">
+          <div class="route-line">
+            <div class="route-truck-anim">
+              <i class="fas fa-truck"></i>
+            </div>
+          </div>
+          <div class="route-distances">
+            <span>~780 km</span>
+          </div>
+        </div>
+        <div class="route-city">
+          <div class="route-city-icon route-city-icon--dest">
+            <i class="fas fa-city"></i>
+          </div>
+          <span class="route-city-name">Hyderabad</span>
+          <span class="route-city-sub">Telangana</span>
+        </div>
+      </div>
+      <div class="route-badges">
+        <div class="route-badge-item">
+          <i class="fas fa-arrow-right"></i>
+          <span>Chennai → Hyderabad</span>
+        </div>
+        <div class="route-badge-sep"></div>
+        <div class="route-badge-item">
+          <i class="fas fa-arrow-left"></i>
+          <span>Hyderabad → Chennai</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="logo logo--white">
+          <span class="logo-icon"><i class="fas fa-truck"></i></span>
+          <span class="logo-text">HYDRA <span class="logo-accent">TRANSPORT</span></span>
+        </div>
+        <p class="footer-desc">Reliable mini transport and goods shifting between Chennai and Hyderabad.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <nav class="footer-nav">
+          <a href="#home">Home</a>
+          <a href="#vehicles">Vehicles</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#why-us">Why Choose Us</a>
+        </nav>
+      </div>
+      <div class="footer-contact">
+        <h4>Our Route</h4>
+        <p><i class="fas fa-route"></i> Chennai ↔ Hyderabad</p>
+        <p><i class="fas fa-clock"></i> Available 7 Days a Week</p>
+        <p><i class="fas fa-map-marker-alt"></i> Tamil Nadu &amp; Telangana</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>© 2024 Hydra Mini Transport. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== FLOATING BOOKING WIDGET ===== -->
+  <div class="booking-widget" id="booking-widget">
+    <div class="booking-widget-inner" id="booking-toggle" onclick="toggleBookingSummary()">
+      <i class="fas fa-shopping-cart"></i>
+      <div class="booking-widget-text">
+        <span class="booking-count" id="booking-count">0 Vehicles</span>
+        <span class="booking-label">Your Booking</span>
+      </div>
+      <i class="fas fa-chevron-up widget-chevron" id="widget-chevron"></i>
+    </div>
+  </div>
+
+  <!-- ===== BOOKING SUMMARY PANEL ===== -->
+  <div class="booking-panel" id="booking-panel">
+    <div class="booking-panel-header">
+      <h3><i class="fas fa-clipboard-list"></i> Your Booking Summary</h3>
+      <button class="panel-close" onclick="toggleBookingSummary()"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="booking-panel-body" id="booking-panel-body">
+      <p class="booking-empty">No vehicles selected yet.<br />Browse our fleet below.</p>
+    </div>
+    <div class="booking-panel-footer" id="booking-panel-footer" style="display:none">
+      <div class="booking-total" id="booking-total">Total: 0 Vehicles</div>
+      <button class="btn btn-primary btn-block" onclick="continueBooking()">
+        <i class="fas fa-arrow-right"></i> Continue Booking
+      </button>
+    </div>
+  </div>
+
+  <!-- ===== VEHICLE DETAIL MODAL ===== -->
+  <div class="modal-overlay" id="modal-overlay" onclick="closeModal()">
+    <div class="modal" id="vehicle-modal" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
+      <div class="modal-body" id="modal-body">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== BOOKING CONFIRM MODAL ===== -->
+  <div class="modal-overlay" id="booking-modal-overlay" onclick="closeBookingModal()">
+    <div class="modal modal--sm" id="booking-modal" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeBookingModal()"><i class="fas fa-times"></i></button>
+      <div class="booking-confirm-body">
+        <div class="booking-confirm-icon"><i class="fas fa-tools"></i></div>
+        <h3>Booking Flow Ready</h3>
+        <p>Payment and backend integration will be added in the next phase. Your selection has been saved!</p>
+        <button class="btn btn-primary btn-block" onclick="closeBookingModal()">Got It</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
